@@ -1,0 +1,43 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-flux-3-prompts",
+  "model_slug": "flux-3",
+  "official_model_name": "Black Forest Labs FLUX 3 Image",
+  "official_maker": "Black Forest Labs",
+  "canonical_url": "https://plykit.ai/flux-3",
+  "modes": [
+    "text-to-image"
+  ],
+  "credit_summary_en": "70 credits at 1K (105 credits at 2K) across 7 aspect ratios — 120 free starter credits fund a full 1K generation.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "flux-3-qs-1",
+      "title_en": "flux-3-qs-1",
+      "title_zh": "手冲咖啡侧逆光静物",
+      "mode": "text-to-image",
+      "file": "prompts/flux-3-qs-1.md"
+    },
+    {
+      "id": "flux-3-qs-2",
+      "title_en": "flux-3-qs-2",
+      "title_zh": "自然生态毛发微距",
+      "mode": "text-to-image",
+      "file": "prompts/flux-3-qs-2.md"
+    },
+    {
+      "id": "flux-3-qs-3",
+      "title_en": "flux-3-qs-3",
+      "title_zh": "宽屏极简氛围底图",
+      "mode": "text-to-image",
+      "file": "prompts/flux-3-qs-3.md"
+    },
+    {
+      "id": "flux-3-qs-4",
+      "title_en": "flux-3-qs-4",
+      "title_zh": "85mm 北向窗光人像",
+      "mode": "text-to-image",
+      "file": "prompts/flux-3-qs-4.md"
+    }
+  ]
+}
